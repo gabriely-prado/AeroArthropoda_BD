@@ -59,7 +59,7 @@ AeroArthropoda/
 ├──  Conexao.java                # Conexão com o banco de dados PostgreSQL
 ├──  imagens/                    # Fotos das espécies (Tripulantes e Formigas)
 ├──  aeroporto_BD1_.sql          # Scripts 
-└──  DER/                      # Modelo Entidade Relacionamento e Mapeamento Lógico
+└──  DER/                        # Modelo Entidade Relacionamento e Mapeamento Lógico
 
 ```
 ### ⚙️ Como Executar o Projeto
