@@ -2,7 +2,7 @@
 
 Trabalho prático da disciplina de **Banco de Dados** realizada no período 2026/2.
 
-### **Integrantes**
+### 👥 **Integrantes**
 * Gabriely Prado Santos - 25.2.8032
 * Guilherme Ferreira Pimentel - 25.2.8017
 
