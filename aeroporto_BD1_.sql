@@ -1,7 +1,7 @@
 CREATE TABLE ESPECIE(
 	id_especie INT NOT NULL,
 	nome VARCHAR(40),
-	categoria VARCHAR(40) CHECK (categoria in ('Formiga', 'Gafanhoto', 'Besouro', 'Libélula')),
+	categoria VARCHAR(40) CHECK (categoria in ('Formiga', 'Gafanhoto', 'Besouro', 'Libélula', 'Joaninha')),
 	tem_asa BOOLEAN NOT NULL DEFAULT FALSE,
 	PRIMARY KEY (id_especie)
 );
