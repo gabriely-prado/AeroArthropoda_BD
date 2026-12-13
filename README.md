@@ -66,6 +66,7 @@ AeroArthropoda/
  **Banco de Dados:**
    * Crie um banco de dados no PostgreSQL.
    * Execute o script .sql disponível na pasta do projeto para criar as tabelas e popular os dados iniciais.
+     
  **Conexão:**
    * No arquivo Conexao.java, ajuste a URL do banco, o *usuário* e a *senha* conforme a configuração do seu PostgreSQL local.
  **Execução:**
