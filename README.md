@@ -70,7 +70,7 @@ AeroArthropoda/
  **Conexão:**
    * No arquivo Conexao.java, ajuste a URL do banco, o *usuário* e a *senha* conforme a configuração do seu PostgreSQL local.
  **Execução:**
-   * Certifique-se de que o driver JDBC do PostgreSQL está adicionado ao classpath / pasta lib/ do projeto.
+   * Certifique-se de que o driver JDBC do PostgreSQL está adicionado a pasta do projeto.
    * Compile e execute a classe SistemaAeroFormigaXP.java no VS Code (ou outra IDE Java).
 
 ### 🎥 Vídeo de Apresentação 
