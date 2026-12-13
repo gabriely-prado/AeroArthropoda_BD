@@ -24,6 +24,7 @@ A principal regra de negócio do sistema é conseguir manter a ***harmonia do ae
 * <b> RN8 </b> - O número de passageiros escalados não pode ultrapassar a capacidade limite de passageiros do avião.
 * <b> RN9 </b> - A origem e o destino de um voo devem ser cômodos diferentes.
 * <b> RN10 </b> - Uma formiga não pode estar em dois voos ao mesmo tempo e ao mesmo horário.
+* <b> RN11 </b> - Duas formigas não podem ocupar o mesmo assento em um mesmo voo.
 
 ### 💾 O que sistema deve ser armazenado
 * As espécies de insetos frequentam o aeroporto, incluindo a identificação de quais delas são formigas ou quais delas possuem asas, além do registro da rivalidade entre as espécies.
