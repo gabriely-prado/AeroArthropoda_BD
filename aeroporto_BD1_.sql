@@ -188,3 +188,15 @@ INSERT INTO BAGAGEM (id_bagagem, descricao, peso_g, id_formiga, id_voo) VALUES
 (506, 'Migalha de pão francês', 0.40, 102, 404),
 (507, 'Gota de suco de laranja', 0.25, 105, 404),
 (508, 'Folha seca do jardim', 0.50, 106, 405);
+
+ALTER TABLE EMBARCA
+ADD CONSTRAINT uq_voo_assento UNIQUE (id_voo, assento);
+ALTER TABLE ESPECIE ADD COLUMN foto_url VARCHAR(100);
+
+UPDATE ESPECIE SET foto_url = 'imagens/' || id_especie || '.png';
+
+ALTER TABLE PARTICIPA
+ADD COLUMN funcao VARCHAR(30) DEFAULT 'Piloto';
+
+SELECT * FROM RIVALIDADE
+SELECT * FROM PARTICIPA
